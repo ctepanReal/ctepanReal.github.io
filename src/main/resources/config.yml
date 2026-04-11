@@ -1,0 +1,36 @@
+key-item:
+  name: "&6&lКЕЙС-КЛЮЧ"
+  lore:
+    - "&7Используй ПКМ, чтобы открыть кейс"
+    - "&7Шанс на редкие награды!"
+
+messages:
+  win: "&6&lКЕЙСЫ &8» &fИгрок &e{player} &fполучил награду: &6{reward}"
+
+rewards:
+  money_small:
+    name: "&a5,000$"
+    chance: 40.0
+    commands:
+      - "eco give {player} 5000"
+  money_big:
+    name: "&a25,000$"
+    chance: 20.0
+    commands:
+      - "eco give {player} 25000"
+  diamond_set:
+    name: "&bАлмазный набор"
+    chance: 25.0
+    commands:
+      - "give {player} diamond_sword 1"
+      - "give {player} diamond_chestplate 1"
+  netherite_sword:
+    name: "&5Незеритовый меч"
+    chance: 10.0
+    commands:
+      - "give {player} netherite_sword 1"
+  donat:
+    name: "&dПривилегия VIP на 7 дней"
+    chance: 5.0
+    commands:
+      - "lp user {player} parent addtemp vip 7d"
