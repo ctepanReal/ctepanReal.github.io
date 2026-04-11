@@ -1,0 +1,13 @@
+name: FunTimeCases
+version: 1.0.0
+main: ru.ctepan.cases.FunTimeCasesPlugin
+api-version: 1.16
+author: ctepan
+commands:
+  case:
+    description: Управление кейсами
+    usage: /case
+permissions:
+  funtimecases.admin:
+    description: Админ-доступ к /case give и /case reload
+    default: op
